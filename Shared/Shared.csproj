@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>  <!-- Главная строка! -->
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Business_Logic\BusinessLogic.csproj" />
+    <ProjectReference Include="..\Logic\Model.csproj" />
+  </ItemGroup>
+</Project>
